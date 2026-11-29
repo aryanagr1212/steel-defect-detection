@@ -1,0 +1,6 @@
+{
+  "tile_width": 416,
+  "tile_height": 256,
+  "stride": 208,
+  "imgsz": 416
+}

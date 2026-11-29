@@ -1,0 +1,110 @@
+{
+  "trained": true,
+  "source": "roboflow",
+  "source_detail": {
+    "source": "roboflow",
+    "data_yaml": "/agent/steel-defect-app/data/roboflow/data.yaml",
+    "class_names": [
+      "class-1",
+      "class-2",
+      "class-3",
+      "class-4"
+    ],
+    "roboflow": {
+      "workspace": "defectdetections",
+      "project": "severstal-steel-defect-detection-fwvje",
+      "version": 1,
+      "url": "https://universe.roboflow.com/defectdetections/severstal-steel-defect-detection-fwvje/dataset/1",
+      "license": "CC BY 4.0"
+    },
+    "frame_eval": "labels",
+    "tiled_from": "/agent/steel-defect-app/data/roboflow/data.yaml",
+    "max_images_per_class": 40,
+    "max_tiles_per_class": 70,
+    "tile_width": 416,
+    "tile_height": 256,
+    "stride": 208,
+    "train_tiles": {
+      "images": 350,
+      "boxes": 504,
+      "images_with_class": {
+        "3": 71,
+        "0": 74,
+        "2": 76,
+        "1": 72,
+        "background": 70
+      }
+    },
+    "val_tiles": {
+      "images": 85,
+      "boxes": 132,
+      "images_with_class": {
+        "background": 17,
+        "3": 19,
+        "2": 18,
+        "1": 19,
+        "0": 21
+      }
+    },
+    "val_source_images": 52,
+    "val_sources_path": "/agent/steel-defect-app/data/yolo_tiles/val_sources.json",
+    "class_mapping_note": "Model labels are the Roboflow names. class-1..class-4 are Severstal ClassId 1..4. A published review maps those ids to crazing, inclusion, pitted surface, and patches; that mapping is not applied as a rename."
+  },
+  "model": "yolov8n.pt",
+  "weights": "weights/best.pt",
+  "imgsz": 416,
+  "epochs_requested": 16,
+  "epochs_completed": 16,
+  "device": "cpu",
+  "batch": 8,
+  "best_epoch_by_map50_95": {
+    "epoch": "13",
+    "train/box_loss": "1.7847",
+    "train/cls_loss": "1.95529",
+    "metrics/precision(B)": "0.45939",
+    "metrics/recall(B)": "0.3419",
+    "metrics/mAP50(B)": "0.35925",
+    "metrics/mAP50-95(B)": "0.16007",
+    "val/box_loss": "2.00089",
+    "val/cls_loss": "2.23467"
+  },
+  "last_epoch": {
+    "epoch": "16",
+    "train/box_loss": "1.67125",
+    "train/cls_loss": "1.73952",
+    "metrics/precision(B)": "0.38008",
+    "metrics/recall(B)": "0.3737",
+    "metrics/mAP50(B)": "0.35846",
+    "metrics/mAP50-95(B)": "0.15327",
+    "val/box_loss": "2.04251",
+    "val/cls_loss": "2.29754"
+  },
+  "results_csv": "weights/results.csv",
+  "weights_note": null,
+  "metrics_note": "Scores are copied from Ultralytics results.csv for this run. They are not a measured improvement over manual inspection.",
+  "finished_at": "2026-11-28T21:31:22+00:00",
+  "held_out_center_hit": {
+    "definition": "A hit means at least one predicted box at confidence >= 0.25 has its center inside a ground-truth box of the same class. Scored on held-out full frames from the Roboflow valid split, not on the tiles used for mAP.",
+    "confidence": 0.25,
+    "images": 52,
+    "hits": 33,
+    "per_class": {
+      "class-1": {
+        "images": 16,
+        "hits": 5
+      },
+      "class-2": {
+        "images": 13,
+        "hits": 6
+      },
+      "class-3": {
+        "images": 18,
+        "hits": 11
+      },
+      "class-4": {
+        "images": 13,
+        "hits": 12
+      }
+    }
+  }
+}
