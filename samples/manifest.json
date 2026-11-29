@@ -1,0 +1,45 @@
+{
+  "source_dataset": "severstal-steel-defect-detection-fwvje",
+  "source_url": "https://universe.roboflow.com/defectdetections/severstal-steel-defect-detection-fwvje/dataset/1",
+  "license": "CC BY 4.0",
+  "note": "Held-out frames from the Roboflow valid split, one per class, for the demo. Not the full dataset.",
+  "evaluation": {
+    "images": 52,
+    "hits": 33,
+    "confidence": 0.25
+  },
+  "images": [
+    {
+      "file": "class-1.jpg",
+      "image_id": "0bb304645_jpg.rf.fbcdb7fa1aadef60ef9a4fa362d05f65.jpg",
+      "severstal_class_id": 1,
+      "class_name": "class-1",
+      "held_out": true,
+      "model_center_hit_at_0.25": true
+    },
+    {
+      "file": "class-2.jpg",
+      "image_id": "b3a8bd174_jpg.rf.0dd1ef6c5dabbc73f0b367057842f97d.jpg",
+      "severstal_class_id": 2,
+      "class_name": "class-2",
+      "held_out": true,
+      "model_center_hit_at_0.25": true
+    },
+    {
+      "file": "class-3.jpg",
+      "image_id": "3c4d16b17_jpg.rf.a16a9519568091ad45e3b6e7424a0b93.jpg",
+      "severstal_class_id": 3,
+      "class_name": "class-3",
+      "held_out": true,
+      "model_center_hit_at_0.25": true
+    },
+    {
+      "file": "class-4.jpg",
+      "image_id": "ad26af6e4_jpg.rf.3f0c864115efb175bf671f24d12c35bf.jpg",
+      "severstal_class_id": 4,
+      "class_name": "class-4",
+      "held_out": true,
+      "model_center_hit_at_0.25": true
+    }
+  ]
+}
