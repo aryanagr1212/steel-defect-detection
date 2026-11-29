@@ -122,7 +122,7 @@ class Detector:
         try:
             from ultralytics import YOLO
         except ImportError as exc:
-            self.load_error = "ultralytics is not installed. Run: pip install -r requirements.txt"
+            self.load_error = f"ultralytics import failed: {exc!r}"
             raise RuntimeError(self.load_error) from exc
         try:
             model = YOLO(str(self.weights))
